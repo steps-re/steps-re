@@ -9,6 +9,8 @@ I build AI and data systems that do real work in energy, defense and science, an
 | Project | What it shows |
 |---|---|
 | [llm-judge-audit](https://github.com/steps-re/llm-judge-audit) | Auditing an LLM-as-judge pipeline over 128,000 theses. Preregistered rules, controls, hard negatives and a validated null took an 881-group headline down to about 410-455. |
+| [claude-cost-router](https://github.com/steps-re/claude-cost-router) | Anthropic-compatible gateway that judges each request and routes it to the cheapest capable model tier, with safety floors so hard work never gets downshifted. |
+| [sci-oss-rot-scanner](https://github.com/steps-re/sci-oss-rot-scanner) | Finds recurring bug classes across scientific Python libraries, with LLM triage and a verification gate. Source of many of my merged upstream fixes. |
 | [extraction-recall](https://github.com/steps-re/extraction-recall) | How much does your LLM extraction pipeline miss? Capture-recapture recall from two blind passes, measured on 200 dissertations. [Live tool](https://steps-re.github.io/extraction-recall/) |
 | [hrciphers-crnn](https://github.com/steps-re/hrciphers-crnn) | A small CRNN for handwritten historical ciphers. Beat or tied the best prior entry on all five ICDAR 2024 HR-Ciphers tasks, scored by the organizers' server. |
 | [voc-english](https://github.com/steps-re/voc-english) | 4,786,035 pages of Dutch East India Company records translated to English, each passage anchored to its scan. Public domain. |
